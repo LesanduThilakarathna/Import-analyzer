@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TradeGuard AI | Global Import Intelligence</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@450;500&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<style>
+  .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; vertical-align: middle; }
+  body { background-color: #f7f9fc; font-family: 'Hanken Grotesk', sans-serif; -webkit-font-smoothing: antialiased; }
+  .precision-border { border: 1px solid rgba(0,0,0,0.06); }
+  @keyframes fadeUp { from { opacity:0; transform:translateY(24px); } to { opacity:1; transform:translateY(0); } }
+  .fade-up { animation: fadeUp 0.6s ease both; }
+  .fade-up-1 { animation-delay: 0.1s; }
+  .fade-up-2 { animation-delay: 0.2s; }
+  .fade-up-3 { animation-delay: 0.3s; }
+  .fade-up-4 { animation-delay: 0.4s; }
+  .grid-bg {
+    background-image: linear-gradient(rgba(0,0,0,0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(0,0,0,0.03) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+</style>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "surface": "#f7f9fc", "on-surface": "#191c1e",
+          "surface-container-lowest": "#ffffff", "surface-container-low": "#f2f4f7",
+          "surface-container": "#eceef1", "surface-container-high": "#e6e8eb",
+          "surface-container-highest": "#e0e3e6", "on-surface-variant": "#5c4037",
+          "kinetic-orange": "#ff4d00"
+        },
+        fontFamily: { display: ["Hanken Grotesk"], mono: ["JetBrains Mono"] }
+      }
+    }
+  }
+</script>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col">
+
+<!-- NAV -->
+<header class="bg-surface-container-lowest border-b precision-border sticky top-0 z-50">
+  <div class="flex justify-between items-center w-full px-8 h-20 max-w-[1440px] mx-auto">
+    <span class="text-2xl font-black tracking-tighter text-on-surface uppercase">TradeGuard <span class="text-kinetic-orange">AI</span></span>
+    <nav class="hidden md:flex items-center gap-8">
+      <a class="text-sm font-bold text-kinetic-orange border-b-2 border-kinetic-orange pb-1" href="#">HOME</a>
+      <a class="text-sm font-medium text-on-surface-variant hover:text-kinetic-orange transition-colors" href="import-analyzer.html">ANALYZER</a>
+      <a class="text-sm font-medium text-on-surface-variant hover:text-kinetic-orange transition-colors" href="https://github.com/LesanduThilakarathna/import-analyzer" target="_blank">GITHUB</a>
+    </nav>
+    <a href="import-analyzer.html" class="bg-kinetic-orange text-white px-6 py-2.5 text-xs font-bold tracking-widest uppercase hover:opacity-90 transition-all">LAUNCH APP →</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="grid-bg min-h-[calc(100vh-80px)] flex items-center justify-center text-center px-8 py-20 relative overflow-hidden">
+  <div class="absolute inset-0 bg-gradient-to-b from-transparent to-surface pointer-events-none"></div>
+  <div class="relative z-10 max-w-4xl mx-auto">
+    <div class="fade-up inline-flex items-center gap-2 bg-kinetic-orange/10 border border-kinetic-orange/20 px-4 py-2 mb-10">
+      <span class="w-2 h-2 bg-kinetic-orange rounded-full animate-pulse"></span>
+      <span class="text-[10px] font-bold tracking-[0.2em] text-kinetic-orange uppercase">AI-Powered · Free · Open Source</span>
+    </div>
+    <h1 class="fade-up fade-up-1 text-[clamp(52px,10vw,108px)] font-black tracking-tighter leading-[0.9] uppercase text-on-surface mb-8">
+      IMPORT<br/><span class="text-kinetic-orange">ANALYZER</span>
+    </h1>
+    <p class="fade-up fade-up-2 text-lg font-medium text-on-surface-variant max-w-xl mx-auto leading-relaxed mb-12">
+      Paste any product list, pick your trade route — get HS codes, duty rates, full tax breakdowns, and compliance risk flags in seconds.
+    </p>
+    <div class="fade-up fade-up-3 flex flex-wrap items-center justify-center gap-4">
+      <a href="import-analyzer.html" class="bg-kinetic-orange text-white px-10 py-4 font-bold text-sm tracking-widest uppercase hover:opacity-90 transition-all shadow-lg">
+        ANALYZE PRODUCTS FREE →
+      </a>
+      <a href="https://github.com/LesanduThilakarathna/import-analyzer" target="_blank" class="border precision-border bg-surface-container-lowest text-on-surface-variant px-10 py-4 font-bold text-sm tracking-widest uppercase hover:bg-surface-container transition-all">
+        ★ STAR ON GITHUB
+      </a>
+    </div>
+
+    <!-- STATS -->
+    <div class="fade-up fade-up-4 flex flex-wrap items-center justify-center gap-12 mt-20 pt-12 border-t precision-border">
+      <div class="text-center">
+        <div class="text-4xl font-black tracking-tighter text-on-surface">180+</div>
+        <div class="text-[10px] font-bold tracking-widest text-on-surface-variant uppercase mt-1">Countries via HS</div>
+      </div>
+      <div class="w-px h-10 bg-black/10 hidden sm:block"></div>
+      <div class="text-center">
+        <div class="text-4xl font-black tracking-tighter text-on-surface">20+</div>
+        <div class="text-[10px] font-bold tracking-widest text-on-surface-variant uppercase mt-1">Destinations</div>
+      </div>
+      <div class="w-px h-10 bg-black/10 hidden sm:block"></div>
+      <div class="text-center">
+        <div class="text-4xl font-black tracking-tighter text-kinetic-orange">&lt;10s</div>
+        <div class="text-[10px] font-bold tracking-widest text-on-surface-variant uppercase mt-1">Analysis Time</div>
+      </div>
+      <div class="w-px h-10 bg-black/10 hidden sm:block"></div>
+      <div class="text-center">
+        <div class="text-4xl font-black tracking-tighter text-on-surface">FREE</div>
+        <div class="text-[10px] font-bold tracking-widest text-on-surface-variant uppercase mt-1">MIT License</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="px-8 py-24 max-w-[1200px] mx-auto w-full">
+  <div class="mb-16">
+    <p class="text-[10px] font-black text-kinetic-orange tracking-[0.4em] uppercase mb-3">// Process</p>
+    <h2 class="text-5xl font-black tracking-tighter uppercase text-on-surface">HOW IT WORKS</h2>
+  </div>
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+    <div class="bg-surface-container-lowest precision-border p-8 hover:-translate-y-1 transition-transform">
+      <div class="text-6xl font-black text-kinetic-orange/20 tracking-tighter mb-6">01</div>
+      <h3 class="text-xl font-black uppercase tracking-tighter mb-3">Pick Your Route</h3>
+      <p class="text-sm text-on-surface-variant leading-relaxed">Select origin and destination countries. The AI adapts all duty rates and tax rules to your specific trade route.</p>
+    </div>
+    <div class="bg-surface-container-lowest precision-border p-8 hover:-translate-y-1 transition-transform">
+      <div class="text-6xl font-black text-kinetic-orange/20 tracking-tighter mb-6">02</div>
+      <h3 class="text-xl font-black uppercase tracking-tighter mb-3">Paste Products</h3>
+      <p class="text-sm text-on-surface-variant leading-relaxed">Bullet points, plain text, rough notes. Paste whatever you have — the AI understands messy product descriptions.</p>
+    </div>
+    <div class="bg-surface-container-lowest precision-border p-8 hover:-translate-y-1 transition-transform">
+      <div class="text-6xl font-black text-kinetic-orange/20 tracking-tighter mb-6">03</div>
+      <h3 class="text-xl font-black uppercase tracking-tighter mb-3">Get Analysis</h3>
+      <p class="text-sm text-on-surface-variant leading-relaxed">HS codes, import duties, VAT, levies, total tax burden, risk flags, and a full strategic summary — in under 10 seconds.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="px-8 py-24 bg-surface-container-low border-y precision-border">
+  <div class="max-w-[1200px] mx-auto w-full">
+    <div class="mb-16">
+      <p class="text-[10px] font-black text-kinetic-orange tracking-[0.4em] uppercase mb-3">// Capabilities</p>
+      <h2 class="text-5xl font-black tracking-tighter uppercase text-on-surface">WHAT YOU GET</h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="bg-surface-container-lowest precision-border p-6">
+        <span class="material-symbols-outlined text-kinetic-orange text-3xl mb-4 block">tag</span>
+        <h3 class="text-sm font-black uppercase tracking-wider mb-2">HS Code ID</h3>
+        <p class="text-xs text-on-surface-variant leading-relaxed">Correct 6–8 digit Harmonized System code for every product. The foundation of all customs clearance.</p>
+      </div>
+      <div class="bg-surface-container-lowest precision-border p-6">
+        <span class="material-symbols-outlined text-kinetic-orange text-3xl mb-4 block">payments</span>
+        <h3 class="text-sm font-black uppercase tracking-wider mb-2">Full Tax Breakdown</h3>
+        <p class="text-xs text-on-surface-variant leading-relaxed">Import duty + VAT/GST + country-specific levies shown separately and as a total burden percentage.</p>
+      </div>
+      <div class="bg-surface-container-lowest precision-border p-6">
+        <span class="material-symbols-outlined text-kinetic-orange text-3xl mb-4 block">crisis_alert</span>
+        <h3 class="text-sm font-black uppercase tracking-wider mb-2">Risk & Compliance</h3>
+        <p class="text-xs text-on-surface-variant leading-relaxed">Warns about permits needed, restricted goods, anti-dumping duties, and items commonly flagged at customs.</p>
+      </div>
+      <div class="bg-surface-container-lowest precision-border p-6">
+        <span class="material-symbols-outlined text-kinetic-orange text-3xl mb-4 block">analytics</span>
+        <h3 class="text-sm font-black uppercase tracking-wider mb-2">Margin Intelligence</h3>
+        <p class="text-xs text-on-surface-variant leading-relaxed">AI summary tells you which products have best and worst margins after all duties — before you place the order.</p>
+      </div>
+      <div class="bg-surface-container-lowest precision-border p-6">
+        <span class="material-symbols-outlined text-kinetic-orange text-3xl mb-4 block">handshake</span>
+        <h3 class="text-sm font-black uppercase tracking-wider mb-2">Trade Agreements</h3>
+        <p class="text-xs text-on-surface-variant leading-relaxed">Flags preferential duty rates from trade agreements between your origin and destination countries.</p>
+      </div>
+      <div class="bg-surface-container-lowest precision-border p-6">
+        <span class="material-symbols-outlined text-kinetic-orange text-3xl mb-4 block">bolt</span>
+        <h3 class="text-sm font-black uppercase tracking-wider mb-2">Zero Setup</h3>
+        <p class="text-xs text-on-surface-variant leading-relaxed">One HTML file. No install, no account, no database. Open in browser, add API key, start analyzing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="px-8 py-28 text-center">
+  <p class="text-[10px] font-black text-kinetic-orange tracking-[0.4em] uppercase mb-6">// Get Started</p>
+  <h2 class="text-[clamp(42px,7vw,80px)] font-black tracking-tighter uppercase text-on-surface mb-6">IMPORT<br/>SMARTER</h2>
+  <p class="text-base text-on-surface-variant max-w-md mx-auto mb-12 leading-relaxed">Free to use. Open source. Built by an importer, for importers.</p>
+  <a href="import-analyzer.html" class="inline-flex items-center gap-3 bg-kinetic-orange text-white px-12 py-5 font-bold text-sm tracking-widest uppercase hover:opacity-90 transition-all shadow-xl">
+    LAUNCH IMPORT ANALYZER →
+  </a>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-surface-container-low border-t precision-border">
+  <div class="w-full py-8 px-8 flex flex-wrap justify-between items-center max-w-[1440px] mx-auto gap-8">
+    <div class="flex items-center gap-6">
+      <span class="text-xs font-black tracking-[0.2em] text-on-surface uppercase">TradeGuard AI</span>
+      <span class="text-[10px] font-bold text-on-surface-variant/60 uppercase">Built by LesanduThilakarathna · MIT License</span>
+    </div>
+    <nav class="flex gap-8">
+      <a class="text-[10px] font-bold text-on-surface-variant hover:text-kinetic-orange transition-colors uppercase tracking-widest" href="https://github.com/LesanduThilakarathna/import-analyzer" target="_blank">GitHub</a>
+      <a class="text-[10px] font-bold text-on-surface-variant hover:text-kinetic-orange transition-colors uppercase tracking-widest" href="https://console.anthropic.com" target="_blank">Get API Key</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
